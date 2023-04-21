@@ -68,3 +68,9 @@ app.post('/register', async (request, response) => {
 ```
 
 Don't forget to import the necessary hashing library and create the `hashPassword` function.
+
+
+## Step 5: Test the Registration
+Start the server and visit the registration page at [http://localhost:3000/register](http://localhost:3000/register). Try registering a new user and logging in with the new account.
+
+That's it! You have now implemented registration in your application.
